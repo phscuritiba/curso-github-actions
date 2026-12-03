@@ -1,0 +1,11 @@
+name: Criando Trigger Deployment
+
+on:
+  deployment
+
+jobs:
+  job-deployment:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Printa Deployment
+        run: echo "Esse job foi trigado por um deployment externo"
