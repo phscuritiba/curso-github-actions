@@ -1,0 +1,11 @@
+name: Testando o Trigger do tipo create
+
+on:
+  create
+
+jobs:
+  print-branch-or-tag-creation:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Avisa sobre criacao da branch
+        run: echo "Uma nova branch ou tag foi criada no repo"
