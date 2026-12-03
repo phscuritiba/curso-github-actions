@@ -2,7 +2,7 @@ name: Testando a regra de protction rule
 
 on:
   branch_protection_rule:
-    types: [created, edit, deleted]
+    types: [created, edited, deleted]
 
 jobs:
   print-modification:
