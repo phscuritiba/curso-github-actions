@@ -1,0 +1,12 @@
+name: Testando a regra de protction rule
+
+on:
+  branch_protection_rule:
+    types: [created, edit, deleted]
+
+jobs:
+  print-modification:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Avisa sobre a modificacao
+        run: echo "Este workflow foi trigado pois a regra de Branch Protection Rule foi alterada"
