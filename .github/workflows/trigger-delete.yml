@@ -1,0 +1,11 @@
+name: Testando o Trigger do tipo delete
+
+on:
+  delete
+
+jobs:
+  print-branch-or-tag-creation:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Avisa sobre remocao da branch
+        run: echo "Uma nova branch ou tag foi deletada no repo"
